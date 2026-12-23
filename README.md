@@ -1,16 +1,16 @@
-## Hi there 👋
+# Hey folks, I'm JasminMartinezTP29
 
-<!--
-**JasminMartinezTP29/JasminMartinezTP29** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Machine learning engineer who loves meditation
 
-Here are some ideas to get you started:
+> Hi everyone, I'm a software architect. Diving into Lua. Coding in Go & Docker. Enjoys sci-fi movies and guitar. 🏔️
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### Random fact
+
+- ⚡ I read changelogs for fun.
+
+### A few things about me
+
+- 📍 Based in Casablanca Morocco
+- 🔭 Currently building a weekend experiment
+- 💬 Ask me about open source
+- 🌱 Learning Bulgarian and Dutch
